@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 打包产物
+dist/
+build/
+
+# 运行时数据（含台账与底稿，禁止入库）
+data/
+
+# 临时与调试产物
+_artifacts/
+*.bak
+*.log
+
+# 编辑器
+.vscode/
+.idea/
